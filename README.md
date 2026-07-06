@@ -11,17 +11,20 @@ permissions of its own.
 
 ## Install
 
-Nothing to install - run it with `npx`:
+The npm package is `posthell-cli`; it installs a command called `posthell`.
+
+Run it with `npx` (no install):
 
 ```bash
 export PH_API_KEY=ph_your_key_here      # from posthell Settings -> Agent access
-npx posthell posts
+npx posthell-cli posts
 ```
 
-Or install it globally:
+Or install it globally, then use the `posthell` command:
 
 ```bash
-npm install -g posthell
+npm install -g posthell-cli
+posthell posts
 ```
 
 ## The safety line

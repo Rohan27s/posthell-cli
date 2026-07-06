@@ -1,5 +1,5 @@
 {
-  "name": "posthell",
+  "name": "posthell-cli",
   "version": "0.1.0",
   "description": "Command-line tool for AI agents (Claude Code, OpenClaw, Cursor) to shape, draft, schedule, and publish social posts through posthell. Agents draft by default; publishing to your non-X networks is opt-in per key, and X always waits for your approval.",
   "bin": {
