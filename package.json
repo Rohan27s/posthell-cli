@@ -1,0 +1,47 @@
+{
+  "name": "posthell",
+  "version": "0.1.0",
+  "description": "Command-line tool for AI agents (Claude Code, OpenClaw, Cursor) to shape, draft, schedule, and publish social posts through posthell. Agents draft by default; publishing to your non-X networks is opt-in per key, and X always waits for your approval.",
+  "bin": {
+    "posthell": "bin/posthell.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "SKILL.md",
+    "README.md",
+    "RECIPES.md"
+  ],
+  "keywords": [
+    "posthell",
+    "social-media",
+    "scheduler",
+    "ai-agent",
+    "agent",
+    "mcp",
+    "openclaw",
+    "claude",
+    "claude-code",
+    "cli",
+    "automation"
+  ],
+  "author": {
+    "name": "Rohan Gotwal",
+    "url": "https://x.com/rohangotwal"
+  },
+  "license": "MIT",
+  "homepage": "https://www.posthell.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rohan27s/posthell-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rohan27s/posthell-cli/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
